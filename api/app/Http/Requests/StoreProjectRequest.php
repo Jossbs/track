@@ -15,7 +15,7 @@ class StoreProjectRequest extends FormRequest
     {
         return [
             'nombre' => ['required', 'string', 'max:255'],
-            
+
             'descripcion' => ['nullable', 'string'],
         ];
     }
